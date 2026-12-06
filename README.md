@@ -58,10 +58,19 @@ This repo is a working, battle-tested setup (not a demo): every script here runs
 
 ## Skills (docs)
 
+- `SOUL.template.md` — a scrubbed, genericized version of the default agent's identity file: the discipline, routing, and orchestration patterns that make a main agent team-aware (personal data removed — replace the placeholders with your own)
 - `skills/team-agent-orchestration/` — running team-based orchestration: work items, role lanes, gates
 - `skills/route-build-equip/` — routing work to the right team, building new teams, equipping them with vetted skills
 - `skills/virtual-team-profiles/` — designing dedicated agent profiles, orchestrator/worker patterns, cross-agent awareness, audit checklists
 - `skills/ephemeral-agent-team-scripts/` — low-RAM one-shot agent teams (the "no separate profiles" pattern)
+- `skills/kanban-orchestrator/` — decomposition playbook + specialist-roster conventions for kanban-style orchestration
+- `skills/kanban-worker/` — pitfalls, examples, and edge cases for kanban workers
+- `skills/parallel-subagent-orchestration/` — orchestrating multiple subagents in parallel on independent workstreams
+- `skills/mesh-map-wiring/` — wiring agent-to-agent interconnect (mesh maps)
+- `skills/mesh-orchestrator-watcher/` — synchronous-style orchestration watcher for agent teams
+- `skills/agent-factory-proving-ground/` — the Agent Factory pattern: generating new team scripts from templates with validation gates
+
+**Deeper workflow skills** (goal ledgers, consensus planning, adversarial QA loops, team/worker execution) come from the [oh-my-hermes](https://github.com/witt3rd/oh-my-hermes) project — install that plugin for the full `ulw-*` / `omh-*` workflow suite this repo's scripts are designed to complement.
 
 ## Design notes
 
