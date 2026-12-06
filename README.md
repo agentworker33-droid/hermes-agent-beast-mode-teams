@@ -1,4 +1,4 @@
-# Hermes Agent Teams
+# Hermes Agent Beast Mode Teams
 
 Multi-agent orchestration for [Hermes Agent](https://hermes-agent.nousresearch.com) with **shared state**, **peer coordination**, and **built-in review loops** — without forcing you to hand-manage a pile of separate profiles.
 
